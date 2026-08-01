@@ -1,0 +1,19 @@
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# CodeBuddy
+.codebuddy/teams/
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
